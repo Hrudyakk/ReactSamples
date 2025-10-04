@@ -1,0 +1,12 @@
+.header_bg {
+  background-color: brown;
+}
+.header_bg .nav-link {
+  color: white;
+}
+.header_bg .nav-link :hover {
+  color: rgb(53, 243, 84);
+}
+.header_bg .navbar-brand {
+  color: white;
+}
