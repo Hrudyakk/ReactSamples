@@ -14,6 +14,7 @@ const AllProducts = ({ pdt, setCartItem }) => {
     </Row>
     </Container>
     
+    
     </>
   )
 }

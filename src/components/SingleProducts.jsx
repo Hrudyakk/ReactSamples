@@ -21,6 +21,10 @@ const SingleProducts = ({ pdt, setCartItem }) => {
     dispatch(addToCart(pdt))
   }
 
+//   const handleAddtoCart = () => {                   if not working add this 
+//   dispatch(addToCart({ ...pdt, id: pdt._id }));
+// };
+
   return (
     <Col lg={3} md={4} sm={6} xs={12} className="p-2">
       <Card className='border border-1 rounded-3 bg-light d-flex flex-column justify-content-center align-items-center pt-4'>

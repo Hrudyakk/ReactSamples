@@ -1,6 +1,6 @@
 
 import Header from './components/Header'
-
+import 'bootstrap/dist/css/bootstrap.min.css';
 import Footer from './components/Footer'
 import AllProducts from './components/AllProducts'
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom'
@@ -11,6 +11,7 @@ import Contact from './components/Contact'
 import Service from './components/Service'
 import ProductDetails from './components/ProductDetails'
 import { useState } from 'react'
+import Cart from './components/Cart'
 
 const App = () => {
   const items = [
@@ -36,14 +37,20 @@ const [cartItem, setCartItem] = useState(0);
             <Route path='/about' element={<About />} />
             <Route path='/products' element ={<AllProducts pdt={items} setCartItem={setCartItem}/>} />
             <Route path="/productdetails/:id" element={<ProductDetails items={items} />} />
+
+            <Route path='/cartitemsview' element={<Cart />} />
+
             <Route path='/service' element={<Service />} />
             <Route path='/gallery' element={<Gallery />} />
             <Route path='/contact' element = {<Contact />} />
+          
     
       
       
       
       </Routes>
+
+       
       
       <Footer />
       

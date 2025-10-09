@@ -15,8 +15,9 @@ function Header() {
 
 
   return (
-    <Navbar expand="lg" className="bg-body-tertiary">
-      <Container fluid className='header_bg p-4 mb-5'>
+    
+    <Navbar expand="lg" className="header_bg mb-5">
+      <Container className='p-2'>
         <Navbar.Brand as = {Link} to='/'>React-Bootstrap</Navbar.Brand>
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
@@ -31,7 +32,7 @@ function Header() {
           </Nav>
            <Nav className="ms-auto">
            
-            <Nav.Link className='border border-1 border-light p-2 rounded-3'><BsCartCheckFill className='fs-4'/><sup><span className="bg-white text-dark px-1 border rounded-circle m-1">{cartItems.length}</span></sup></Nav.Link>
+            <Nav.Link as = {Link} to ='/cartitemsview' className='border border-1 border-light p-2 rounded-3'><BsCartCheckFill className='fs-4'/><sup><span className="bg-white text-dark px-1 border rounded-circle m-1">{cartItems.length}</span></sup></Nav.Link>
            
       
           </Nav>
